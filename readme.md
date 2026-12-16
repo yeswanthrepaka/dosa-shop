@@ -17,3 +17,9 @@
 
 # Hot Fix 3
 * Hot fix done in this also
+
+# Panner Dosa
+* Dosa batter
+* Panner
+* Light oil
+
