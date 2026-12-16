@@ -8,3 +8,9 @@
 * Dosa Batter
 * Light Oil
 * Erra Karam
+
+# Egg Dosa
+* Dosa Batter
+* 1 Egg
+* Karam
+* Light Oil
